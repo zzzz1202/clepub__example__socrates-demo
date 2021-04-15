@@ -1,0 +1,9 @@
+$import:
+  ChapterContent: ChapterContent
+
+Chapter:
+  title: string
+
+  contents:
+    $array:
+      $ref: ChapterContent.Content

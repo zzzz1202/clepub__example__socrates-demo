@@ -1,0 +1,49 @@
+$define:
+  # 漂亮的修饰，跳到其他章节
+  TableOfContents:
+    TableOfContents:
+      title?: string
+      chapters:
+        $array: string
+
+  # 全部展示，自动滚动
+  Intro:
+    Intro:
+      title?: string
+      duration: number
+      paragraphs:
+        $array: string
+
+  (call):
+    (call): string
+
+  (jump):
+    (jump): string
+
+  (label):
+    (label): string
+
+  (set):
+    (set): string
+
+  (get):
+    (get): string
+
+  (match):
+    (match):
+      $array:
+        pattern: any
+        contents:
+          $array:
+            $ref: Content
+
+  Content:
+    $union:
+      - $ref: TableOfContents
+      - $ref: Intro
+      - $ref: (call)
+      - $ref: (jump)
+      - $ref: (label)
+      - $ref: (set)
+      - $ref: (get)
+      - $ref: (match)

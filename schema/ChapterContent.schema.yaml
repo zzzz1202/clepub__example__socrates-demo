@@ -1,0 +1,82 @@
+$define:
+  ChapterStart:
+    ChapterStart:
+      title: string
+
+  Dialog:
+    Dialog:
+      teacher: string
+
+      teacherNotes?:
+        $array:
+          name: string
+          text: string
+
+      student: string
+
+      studentNotes?:
+        $array:
+          name: string
+          text: string
+
+  Comment:
+    Comment: string
+
+  Image:
+    Image: uri
+
+  Sandbox:
+    Sandbox:
+      lang: string
+      code: string
+      edit?: string
+
+  Card:
+    Card:
+      title: string
+      text: string
+
+  RadioInput:
+    RadioInput:
+      input?: string
+      options:
+        $array: string
+
+  (call):
+    (call): string
+
+  (jump):
+    (jump): string
+
+  (label):
+    (label): string
+
+  (set):
+    (set): string
+
+  (get):
+    (get): string
+
+  (match):
+    (match):
+      $array:
+        pattern: any
+        contents:
+          $array:
+            $ref: Content
+
+  Content:
+    $union:
+      - $ref: ChapterStart
+      - $ref: Dialog
+      - $ref: Comment
+      - $ref: Image
+      - $ref: Sandbox
+      - $ref: Card
+      - $ref: RadioInput
+      - $ref: (call)
+      - $ref: (jump)
+      - $ref: (label)
+      - $ref: (set)
+      - $ref: (get)
+      - $ref: (match)

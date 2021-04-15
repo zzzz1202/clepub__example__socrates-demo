@@ -1,0 +1,7 @@
+$import:
+  RecessContent: RecessContent
+
+Recess:
+  contents:
+    $array:
+      $ref: RecessContent.Content

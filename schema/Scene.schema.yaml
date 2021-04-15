@@ -1,0 +1,9 @@
+$import:
+  SceneContent: SceneContent
+
+# 单内容序列，控制移交给内容组建。
+
+Scene:
+  contents:
+    $array:
+      $ref: SceneContent.Content

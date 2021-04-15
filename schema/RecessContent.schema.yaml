@@ -1,0 +1,40 @@
+$define:
+  Text:
+    Text: string
+
+  Image:
+    Image: uri
+
+  (call):
+    (call): string
+
+  (jump):
+    (jump): string
+
+  (label):
+    (label): string
+
+  (set):
+    (set): string
+
+  (get):
+    (get): string
+
+  (match):
+    (match):
+      $array:
+        pattern: any
+        contents:
+          $array:
+            $ref: Content
+
+  Content:
+    $union:
+      - $ref: Text
+      - $ref: Image
+      - $ref: (call)
+      - $ref: (jump)
+      - $ref: (label)
+      - $ref: (set)
+      - $ref: (get)
+      - $ref: (match)

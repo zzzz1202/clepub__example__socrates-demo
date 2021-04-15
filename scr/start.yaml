@@ -1,0 +1,6 @@
+$schema: Scene
+
+Scene:
+  contents:
+
+  - (jump): intro
