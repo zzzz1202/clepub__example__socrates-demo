@@ -1,6 +1,6 @@
 {
-  "name": "Socrates-demo",
-  "description": "Socrates-demo",
+  "name": "苏格拉底教学示例",
+  "description": "socrates demo",
   "version": "v0.0.1",
   "system": {
     "name": "Socrates",
