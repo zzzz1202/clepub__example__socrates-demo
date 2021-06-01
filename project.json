@@ -4,7 +4,7 @@
   "version": "v0.0.1",
   "system": {
     "name": "Socrates",
-    "url": "https://socrates-cleword-explore.prod.oc.forchange.cn/#/system"
+    "url": "https://socrates.cleword.cn/#/system"
   },
   "main": "start",
   "input": "src",
